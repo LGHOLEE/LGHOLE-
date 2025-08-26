@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LGHOLE PANEL</title>
+    <style>
+        body {
+            background-color: #111;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            padding: 20px;
+            background: #222;
+        }
+        header h1 {
+            margin: 10px 0;
+            font-size: 2.5em;
+            color: #ff0000;
+        }
+        .logo img {
+            width: 200px;
+        }
+        .products {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 30px;
+        }
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 10px;
+            margin: 10px;
+            padding: 20px;
+            width: 200px;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            border-color: #ff0000;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .price {
+            font-size: 1.2em;
+            margin: 10px 0;
+            color: #0f0;
+        }
+        .contact {
+            margin: 40px 0;
+        }
+        .contact a {
+            background: #5865F2; /* Discord color */
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.2em;
+        }
+        .contact a:hover {
+            background: #404EED;
+        }
+
+        /* Responsive design for mobile */
+        @media (max-width: 600px) {
+            .products {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="https://files.catbox.moe/gm7m0o.png" alt="LGHOLE Logo">
+        </div>
+        <h1>LGHOLE PANEL</h1>
+    </header>
+
+    <section class="products">
+        <div class="card">
+            <img src="https://files.catbox.moe/gm7m0o.png" alt="3 Days Panel">
+            <div class="price">3 DAYS - 2$</div>
+        </div>
+        <div class="card">
+            <img src="https://files.catbox.moe/gm7m0o.png" alt="1 Week Panel">
+            <div class="price">1 WEEK - 4$</div>
+        </div>
+        <div class="card">
+            <img src="https://files.catbox.moe/gm7m0o.png" alt="2 Weeks Panel">
+            <div class="price">2 WEEKS - 8$</div>
+        </div>
+        <div class="card">
+            <img src="https://files.catbox.moe/gm7m0o.png" alt="4 Weeks Panel">
+            <div class="price">4 WEEKS - 14$</div>
+        </div>
+    </section>
+
+    <div class="contact">
+        <a href="https://discordapp.com/users/1_smn_10" target="_blank">
+            Contact on Discord
+        </a>
+    </div>
+</body>
+</html>
